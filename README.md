@@ -4,5 +4,5 @@
 ## [Kline Lab](https://github.com/Patrick-LC/Kline-Lab-Portfolio)｜市場預測與模型驗證
 用 BTC／ETH 的一小時 K 線預測未來四小時的報酬分布。系統保存決策當下的預測，等行情到期再評分，分開看歷史樣本外與即時前瞻結果。候選未達驗證門檻時，保留現行模型。
 
-## 大學畢業論文｜用機器學習偵測以太坊龐氏合約
+## 用機器學習偵測以太坊龐氏合約
 研究如何利用以太坊交易資料辨識疑似龐氏合約。相關公開 repo：[Detecting Ponzi Scheme Contracts on Ethereum](https://github.com/Patrick-LC/Detecting-Ponzi-Scheme-Contracts-on-Ethereum)。
