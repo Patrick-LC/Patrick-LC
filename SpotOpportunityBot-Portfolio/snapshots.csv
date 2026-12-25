@@ -1,0 +1,5 @@
+symbol,asof_utc,market_cap_usd,open_interest_usd,price_usd,reference_price_usd,reference_series
+DEMO-A,2026-01-01T00:00:00Z,1000000,100000,10,9.5,synthetic-A
+DEMO-A,2026-01-01T01:00:00Z,1050000,120000,10.5,10,synthetic-A
+DEMO-B,2026-01-01T00:00:00Z,2000000,300000,20,19,synthetic-B
+DEMO-B,2026-01-01T01:00:00Z,2020000,270000,20.2,,
